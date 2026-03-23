@@ -1,0 +1,15 @@
+@Rodrigo0132 ➜ /workspaces/Testes-de-Triangulos (main) $ pytest -v
+====================================== test session starts ======================================
+platform linux -- Python 3.12.1, pytest-9.0.1, pluggy-1.6.0 -- /usr/local/py-utils/venvs/pytest/bin/python
+cachedir: .pytest_cache
+rootdir: /workspaces/Testes-de-Triangulos
+plugins: anyio-4.11.0
+collected 7 items                                                                               
+
+test_triangulo.py::test1 PASSED                                                           [ 14%]
+test_triangulo.py::test2 PASSED                                                           [ 28%]
+test_triangulo.py::test3 PASSED                                                           [ 42%]
+test_triangulo.py::test4 PASSED                                                           [ 57%]
+test_triangulo.py::test5 PASSED                                                           [ 71%]
+test_triangulo.py::test6 PASSED                                                           [ 85%]
+test_triangulo.py::test7 PASSED                                                           [100%]
